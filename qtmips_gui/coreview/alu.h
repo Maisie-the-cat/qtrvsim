@@ -1,14 +1,13 @@
 #ifndef COREVIEW_ALU_H
 #define COREVIEW_ALU_H
 
-#include <QGraphicsObject>
+#include <QGraphicsItem>
 #include <qtmipsmachine.h>
-#include "../coreview.h"
 #include "connection.h"
 
 namespace coreview {
 
-class Alu : public QGraphicsObject {
+class Alu : public QGraphicsItem {
 public:
     Alu();
 
@@ -26,12 +25,6 @@ private:
     Connector *con_in_a, *con_in_b, *con_out, *con_ctl;
 };
 
-}
-
-#else
-
-namespace coreview {
-    class Alu;
 }
 
 #endif // COREVIEW_ALU_H
