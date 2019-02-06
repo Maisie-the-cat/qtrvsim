@@ -45,6 +45,8 @@
 #include <memory.h>
 #include <core.h>
 #include <cache.h>
+#include <physaddrspace.h>
+#include <peripheral.h>
 
 namespace machine {
 
@@ -92,6 +94,7 @@ private:
 
     Registers *regs;
     Memory *mem, *mem_program_only;
+    PhysAddrSpace *physaddrspace;
     Cache *cch_program, *cch_data;
     Core *cr;
 
