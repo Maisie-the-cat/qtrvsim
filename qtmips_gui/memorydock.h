@@ -50,6 +50,9 @@ public:
 
     void setup(machine::QtMipsMachine *machine);
 
+signals:
+    void machine_setup(machine::QtMipsMachine *machine);
+
 private:
 
 };
