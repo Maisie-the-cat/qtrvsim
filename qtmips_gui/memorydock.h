@@ -44,6 +44,8 @@
 class MemoryDock : public QDockWidget  {
     Q_OBJECT
 
+    using Super = QDockWidget;
+
 public:
     MemoryDock(QWidget *parent, QSettings *settings);
 
