@@ -43,6 +43,7 @@
 #include <qvector.h>
 #include <qstring.h>
 #include <memory.h>
+#include "symboltable.h"
 
 namespace machine {
 
@@ -55,6 +56,7 @@ public:
     void to_memory(Memory *mem); // Writes all loaded sections to memory
     std::uint32_t end(); // Return address after which there is no more code for sure
     std::uint32_t get_executable_entry();
+    SymbolTable *get_symbol_table();
 private:
     int fd;
     Elf *elf;
