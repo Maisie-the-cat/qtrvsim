@@ -58,6 +58,7 @@ public slots:
     void set_cell_size(int index);
     void go_to_address(std::uint32_t address);
     void focus_address(std::uint32_t address);
+    void recompute_columns();
 protected:
     void keyPressEvent(QKeyEvent *event);
 private slots:
