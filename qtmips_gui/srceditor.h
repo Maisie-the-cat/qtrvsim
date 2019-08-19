@@ -55,6 +55,7 @@ public:
     bool loadByteArray(const QByteArray &content, QString filename = "");
     void setCursorToLine(int ln);
     void setFileName(QString filename);
+    bool isModified() const;
 private:
     QSyntaxHighlighter *highlighter;
     void setup_common();
