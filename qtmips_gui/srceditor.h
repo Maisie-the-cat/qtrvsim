@@ -56,11 +56,14 @@ public:
     void setCursorToLine(int ln);
     void setFileName(QString filename);
     bool isModified() const;
+    void setSaveAsRequired(bool val);
+    bool saveAsRequired();
 private:
     QSyntaxHighlighter *highlighter;
     void setup_common();
     QString fname;
     QString tname;
+    bool saveAsRequiredFl;
 };
 
 #endif // SRCEDITOR_H
